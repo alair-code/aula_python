@@ -25,3 +25,10 @@ dia = input('Qual é o dia do seu nascimento? ')
 mes = input('Qual é o mês do seu nascimento? ')
 ano = input('Qual é o ano do seu nascimento? ')
 print ('Você nasceu no dia', dia, 'de', mes, 'de', ano,'. Que legal!')
+
+#Soma entre dois números
+num1 = int(input('Digite o primeiro número: '))
+num2 = int(input('Digite o segundo número: '))
+soma = num1 + num2
+print ('A soma entre', num1, 'e', num2, 'é igual a', soma)
+
